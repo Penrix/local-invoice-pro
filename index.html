@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LocalInvoice Pro — 100% Offline PDF Invoice Organizer &amp; Tax Ledger</title>
+  <meta name="description" content="Batch rename messy vendor PDF invoices and export accountant-ready CSV & Excel tax ledgers completely offline. One-time $15 license, zero subscriptions.">
+  <style>
+    :root {
+      --bg: #0b1019; --panel: #141c2b; --text: #eef3fb; --muted: #93a4bd;
+      --border: #253349; --accent: #34d399; --accent-ink: #062218;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.65;
+      max-width: 920px; margin: 0 auto; padding: 52px 20px 72px;
+    }
+    .tag {
+      display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 0.82rem;
+      background: rgba(52,211,153,0.12); color: var(--accent); border: 1px solid rgba(52,211,153,0.35);
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 2.3rem; line-height: 1.2; margin-bottom: 14px; }
+    .lead { font-size: 1.1rem; color: var(--muted); max-width: 720px; margin-bottom: 28px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-bottom: 42px; }
+    .btn {
+      display: inline-block; padding: 12px 22px; border-radius: 8px; text-decoration: none;
+      font-weight: 600; font-size: 0.96rem;
+    }
+    .btn-primary { background: var(--accent); color: var(--accent-ink); }
+    .btn-ghost { border: 1px solid var(--border); color: var(--text); background: var(--panel); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-bottom: 36px; }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 20px;
+    }
+    .card h2 { font-size: 1.05rem; margin-bottom: 6px; color: var(--accent); }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    pre {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+      padding: 16px; overflow-x: auto; font-size: 0.86rem; color: #cbd5e1; margin-bottom: 36px;
+    }
+    footer {
+      border-top: 1px solid var(--border); padding-top: 20px; color: var(--muted);
+      font-size: 0.86rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <span class="tag">100% Offline Desktop App · Zero Cloud Uploads · $15 One-Time</span>
+  <h1>Turn 200 Messy Vendor PDFs Into a Clean Tax Ledger in 10 Seconds.</h1>
+  <p class="lead">
+    Stop uploading sensitive AWS, Stripe, client, and travel invoices to random cloud SaaS websites or paying $19/month forever.
+    LocalInvoice Pro runs strictly on your own computer—extracting dates, vendors, currencies, taxes, and totals into standardized PDFs and accountant-ready spreadsheets.
+  </p>
+
+  <div class="cta-row">
+    <a class="btn btn-primary" href="#checkout-setup">Get LocalInvoice Pro — $15 One-Time</a>
+    <a class="btn btn-ghost" href="https://penrix.github.io/private-invoice-maker/">Try Free Web Invoice Maker →</a>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Multi-Currency Smart Parsing</h2>
+      <p>Automatically detects USD ($), EUR (€), GBP (£), CAD, AUD, and JPY across SaaS, contractor, and travel PDF receipts.</p>
+    </div>
+    <div class="card">
+      <h2>Safe Copy &amp; Batch Rename</h2>
+      <p>Copies and renames files to clean rules like <code>2026-12-15_USD108.25_Amazon_Web_Services_Inc_AWS-994821.pdf</code> while keeping originals untouched.</p>
+    </div>
+    <div class="card">
+      <h2>Tax-Ready CSV &amp; Excel</h2>
+      <p>Exports <code>Tax_Ledger.csv</code> and formatted <code>Tax_Ledger.xlsx</code> with per-currency <code>=SUMIFS(...)</code> totals and duplicate highlighting.</p>
+    </div>
+  </div>
+
+  <pre>Before:
+  invoice_8472910.pdf
+  receipt_dec_2026(1).pdf
+  download.pdf
+
+After (10 seconds, zero internet needed):
+  2026-12-15_USD108.25_Amazon_Web_Services_Inc_AWS-994821.pdf
+  2026-12-16_EUR47.60_CloudMetrics_GmbH_CM-2026-441.pdf
+  Tax_Ledger.csv + Tax_Ledger.xlsx (Ready for your CPA)</pre>
+
+  <div id="checkout-setup" class="card" style="margin-bottom: 32px;">
+    <h2>What's Included ($15 Lifetime License — Windows, macOS &amp; Linux)</h2>
+    <p style="margin-top: 8px;">
+      • Standalone Windows <code>LocalInvoicePro.exe</code> (no Python required)<br>
+      • Cross-platform Python GUI + CLI source for macOS &amp; Linux<br>
+      • All future v1.x parser rules &amp; templates<br>
+      <em>Checkout link connecting via Gumroad / PayPal USD — check <a href="https://penrix.github.io/" style="color:var(--accent);">penrix.github.io</a> for live release.</em>
+    </p>
+  </div>
+
+  <footer>
+    <span>Built by <a href="https://penrix.github.io/">Penrix Privacy Tools</a></span>
+    <span><a href="https://github.com/Penrix">GitHub @Penrix</a></span>
+  </footer>
+</body>
+</html>
